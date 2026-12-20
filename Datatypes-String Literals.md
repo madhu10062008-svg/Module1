@@ -17,3 +17,4 @@ print(men_stepped_on_the_moon)
 <img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/1d49c4d7-b74a-4f8a-a086-dade3f2d366a" />
 
 ## Result
+Successfully wrote a Python program to read a string from the user and then print it.
